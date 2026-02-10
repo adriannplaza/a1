@@ -1,0 +1,17 @@
+<cursos>
+    <curso id="1">
+        <nombre>Desarrollo de Aplicaciones Multiplataforma</nombre>
+        <centro>IES Tecnológico</centro>
+        <horasTotales>2000</horasTotales>
+    </curso>
+    <curso id="2">
+        <nombre>Desarrollo de Aplicaciones Web</nombre>
+        <centro>IES Tecnológico</centro>
+        <horasTotales>2000</horasTotales>
+    </curso>
+    <curso id="3">
+        <nombre>Administración de Sistemas Informáticos en Red</nombre>
+        <centro>IES Tecnológico</centro>
+        <horasTotales>2000</horasTotales>
+    </curso>
+</cursos>
